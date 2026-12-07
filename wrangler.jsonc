@@ -9,6 +9,10 @@
     "not_found_handling": "404-page"
   },
   "d1_databases": [
-    { "binding": "DB", "database_name": "boutique-db" }
+    {
+      "binding": "DB",
+      "database_name": "boutique-db",
+      "database_id": "a825305a-94e8-4e6d-9687-22108438e7ef"
+    }
   ]
 }
